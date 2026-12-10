@@ -1,0 +1,4134 @@
+fileFormatVersion: 2
+guid: 8585b06690ef56341948a53cc878fec5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 727261415638252904
+    second: mistForest05Particles_0
+  - first:
+      213: 218222577157613078
+    second: mistForest05Particles_1
+  - first:
+      213: 2312034809690420034
+    second: mistForest05Particles_2
+  - first:
+      213: -7758642307790279971
+    second: mistForest05Particles_3
+  - first:
+      213: -7245845971586630005
+    second: mistForest05Particles_4
+  - first:
+      213: 7540730864103078184
+    second: mistForest05Particles_5
+  - first:
+      213: 2695353962581453789
+    second: mistForest05Particles_6
+  - first:
+      213: 6385397409672476690
+    second: mistForest05Particles_7
+  - first:
+      213: 6774768518957256865
+    second: mistForest05Particles_8
+  - first:
+      213: 6847460471234679308
+    second: mistForest05Particles_9
+  - first:
+      213: 2123415477962640395
+    second: mistForest05Particles_10
+  - first:
+      213: -7195500008210214531
+    second: mistForest05Particles_11
+  - first:
+      213: -1075723659127594046
+    second: mistForest05Particles_12
+  - first:
+      213: 2929070632160074645
+    second: mistForest05Particles_13
+  - first:
+      213: -29934192596782794
+    second: mistForest05Particles_14
+  - first:
+      213: -8930420608999749750
+    second: mistForest05Particles_15
+  - first:
+      213: 7351325035370581481
+    second: mistForest05Particles_16
+  - first:
+      213: -8649551115813080550
+    second: mistForest05Particles_17
+  - first:
+      213: -5954941215296885084
+    second: mistForest05Particles_18
+  - first:
+      213: 275773777991483661
+    second: mistForest05Particles_19
+  - first:
+      213: 5843845427764492898
+    second: mistForest05Particles_20
+  - first:
+      213: 9100356455917072940
+    second: mistForest05Particles_21
+  - first:
+      213: 6643069675628598052
+    second: mistForest05Particles_22
+  - first:
+      213: 1922839756601043825
+    second: mistForest05Particles_23
+  - first:
+      213: -7524608193702109042
+    second: mistForest05Particles_24
+  - first:
+      213: 6901281119207371000
+    second: mistForest05Particles_25
+  - first:
+      213: 6124144350830739394
+    second: mistForest05Particles_26
+  - first:
+      213: 339818698622061727
+    second: mistForest05Particles_27
+  - first:
+      213: -2710162212858886502
+    second: mistForest05Particles_28
+  - first:
+      213: -514220757917993348
+    second: mistForest05Particles_29
+  - first:
+      213: -7641040697077787956
+    second: mistForest05Particles_30
+  - first:
+      213: 473505550045733716
+    second: mistForest05Particles_31
+  - first:
+      213: 9124731345513313369
+    second: mistForest05Particles_32
+  - first:
+      213: 697614860652217324
+    second: mistForest05Particles_33
+  - first:
+      213: 4232674384137468715
+    second: mistForest05Particles_34
+  - first:
+      213: -1019031741787617333
+    second: mistForest05Particles_35
+  - first:
+      213: 5699098921083753239
+    second: mistForest05Particles_36
+  - first:
+      213: 3554178046176302300
+    second: mistForest05Particles_37
+  - first:
+      213: 7589607061544084238
+    second: mistForest05Particles_38
+  - first:
+      213: -2629469847948192256
+    second: mistForest05Particles_39
+  - first:
+      213: -3800964652434970806
+    second: mistForest05Particles_40
+  - first:
+      213: 284415336733546754
+    second: mistForest05Particles_41
+  - first:
+      213: -6238425086284963109
+    second: mistForest05Particles_42
+  - first:
+      213: -5624057738541834289
+    second: mistForest05Particles_43
+  - first:
+      213: -5614512065884379101
+    second: mistForest05Particles_44
+  - first:
+      213: -4835250120649102491
+    second: mistForest05Particles_45
+  - first:
+      213: -356175073796506683
+    second: mistForest05Particles_46
+  - first:
+      213: -4754913514462171838
+    second: mistForest05Particles_47
+  - first:
+      213: -8606087163659450130
+    second: mistForest05Particles_48
+  - first:
+      213: -8749067315530534047
+    second: mistForest05Particles_49
+  - first:
+      213: -7801952005593597203
+    second: mistForest05Particles_50
+  - first:
+      213: 9094091390061769849
+    second: mistForest05Particles_51
+  - first:
+      213: -7223957313445757615
+    second: mistForest05Particles_52
+  - first:
+      213: -6089340515836207222
+    second: mistForest05Particles_53
+  - first:
+      213: 3229852430500233437
+    second: mistForest05Particles_54
+  - first:
+      213: -7664581915801930265
+    second: mistForest05Particles_55
+  - first:
+      213: -893023606026765866
+    second: mistForest05Particles_56
+  - first:
+      213: -5188747051816221486
+    second: mistForest05Particles_57
+  - first:
+      213: -374860957992037678
+    second: mistForest05Particles_58
+  - first:
+      213: 1423239506317873308
+    second: mistForest05Particles_59
+  - first:
+      213: 4281082467572074114
+    second: mistForest05Particles_60
+  - first:
+      213: 3643544317992896758
+    second: mistForest05Particles_61
+  - first:
+      213: 260576521070419608
+    second: mistForest05Particles_62
+  - first:
+      213: -6976490751417810384
+    second: mistForest05Particles_63
+  - first:
+      213: -2694769686813921949
+    second: mistForest05Particles_64
+  - first:
+      213: 2231840799654467139
+    second: mistForest05Particles_65
+  - first:
+      213: -3685338117408610429
+    second: mistForest05Particles_66
+  - first:
+      213: 5358341610493402272
+    second: mistForest05Particles_67
+  - first:
+      213: 8247764791247723456
+    second: mistForest05Particles_68
+  - first:
+      213: -4599181083391923674
+    second: mistForest05Particles_69
+  - first:
+      213: -7409192668634737334
+    second: mistForest05Particles_70
+  - first:
+      213: -5026300150753843713
+    second: mistForest05Particles_71
+  - first:
+      213: -2942034667135031073
+    second: mistForest05Particles_72
+  - first:
+      213: 1344849859280318259
+    second: mistForest05Particles_73
+  - first:
+      213: 7397529183527651299
+    second: mistForest05Particles_74
+  - first:
+      213: 3009727316364551263
+    second: mistForest05Particles_75
+  - first:
+      213: 1722458631912742972
+    second: mistForest05Particles_76
+  - first:
+      213: 6924210917820839548
+    second: mistForest05Particles_77
+  - first:
+      213: -2858618750460540423
+    second: mistForest05Particles_78
+  - first:
+      213: -7982046255573005915
+    second: mistForest05Particles_79
+  - first:
+      213: 2278368411685841579
+    second: mistForest05Particles_80
+  - first:
+      213: -8411850494123732147
+    second: mistForest05Particles_81
+  - first:
+      213: -3195358246716855685
+    second: mistForest05Particles_82
+  - first:
+      213: 2943811043761348491
+    second: mistForest05Particles_83
+  - first:
+      213: 5751150917132425789
+    second: mistForest05Particles_84
+  - first:
+      213: -1291916507033291275
+    second: mistForest05Particles_85
+  - first:
+      213: -2927041637174847261
+    second: mistForest05Particles_86
+  - first:
+      213: -5563086334793889568
+    second: mistForest05Particles_87
+  - first:
+      213: 7692108444542863074
+    second: mistForest05Particles_88
+  - first:
+      213: 8502651332631224459
+    second: mistForest05Particles_89
+  - first:
+      213: 2728673419774769532
+    second: mistForest05Particles_90
+  - first:
+      213: 5825994301617744795
+    second: mistForest05Particles_91
+  - first:
+      213: -2699397407228883958
+    second: mistForest05Particles_92
+  - first:
+      213: 8884131824943847715
+    second: mistForest05Particles_93
+  - first:
+      213: -1074591326195788364
+    second: mistForest05Particles_94
+  - first:
+      213: -1413911331044338341
+    second: mistForest05Particles_95
+  - first:
+      213: -4707269717320712922
+    second: mistForest05Particles_96
+  - first:
+      213: 6816165258153036643
+    second: mistForest05Particles_97
+  - first:
+      213: -2866518771184640310
+    second: mistForest05Particles_98
+  - first:
+      213: -7588744103531045553
+    second: mistForest05Particles_99
+  - first:
+      213: -4870474548904251082
+    second: mistForest05Particles_100
+  - first:
+      213: -15568176374841651
+    second: mistForest05Particles_101
+  - first:
+      213: 4196990291133140816
+    second: mistForest05Particles_102
+  - first:
+      213: 4152776779038192667
+    second: mistForest05Particles_103
+  - first:
+      213: 9152469496856223456
+    second: mistForest05Particles_104
+  - first:
+      213: 8490443695986580228
+    second: mistForest05Particles_105
+  - first:
+      213: -1302298546559514564
+    second: mistForest05Particles_106
+  - first:
+      213: 5341250672564300254
+    second: mistForest05Particles_107
+  - first:
+      213: -52263172944765599
+    second: mistForest05Particles_108
+  - first:
+      213: -8968123943309336224
+    second: mistForest05Particles_109
+  - first:
+      213: -6337252246763885689
+    second: mistForest05Particles_110
+  - first:
+      213: 3851510036937254073
+    second: mistForest05Particles_111
+  - first:
+      213: 2172356288338047342
+    second: mistForest05Particles_112
+  - first:
+      213: -4721204126473464565
+    second: mistForest05Particles_113
+  - first:
+      213: -5961576809278772561
+    second: mistForest05Particles_114
+  - first:
+      213: 8973548378738134372
+    second: mistForest05Particles_115
+  - first:
+      213: 3568923865645252648
+    second: mistForest05Particles_116
+  - first:
+      213: -974501320769771444
+    second: mistForest05Particles_117
+  - first:
+      213: -8487514682670321242
+    second: mistForest05Particles_118
+  - first:
+      213: 4065757337311907821
+    second: mistForest05Particles_119
+  - first:
+      213: -6387104989821660901
+    second: mistForest05Particles_120
+  - first:
+      213: -3159888988495025455
+    second: mistForest05Particles_121
+  - first:
+      213: -7234353074714410119
+    second: mistForest05Particles_122
+  - first:
+      213: -3825317140372515316
+    second: mistForest05Particles_123
+  - first:
+      213: 8502099700535171880
+    second: mistForest05Particles_124
+  - first:
+      213: 6508270567096045616
+    second: mistForest05Particles_125
+  - first:
+      213: 6261262659137325244
+    second: mistForest05Particles_126
+  - first:
+      213: -1958217429737032754
+    second: mistForest05Particles_127
+  - first:
+      213: 9162719660650247959
+    second: mistForest05Particles_128
+  - first:
+      213: -5353215186533610178
+    second: mistForest05Particles_129
+  - first:
+      213: -6931221215789267418
+    second: mistForest05Particles_130
+  - first:
+      213: -4919777774785273321
+    second: mistForest05Particles_131
+  - first:
+      213: 5605077536636160315
+    second: mistForest05Particles_132
+  - first:
+      213: -5000953379847520927
+    second: mistForest05Particles_133
+  - first:
+      213: 4716187885106085117
+    second: mistForest05Particles_134
+  - first:
+      213: -2223569233338049518
+    second: mistForest05Particles_135
+  - first:
+      213: 7984224311566598978
+    second: mistForest05Particles_136
+  - first:
+      213: 7225568364957052084
+    second: mistForest05Particles_137
+  - first:
+      213: 652630765503559719
+    second: mistForest05Particles_138
+  - first:
+      213: -1698750458268247075
+    second: mistForest05Particles_139
+  - first:
+      213: -5887409100639509197
+    second: mistForest05Particles_140
+  - first:
+      213: 4010402592694931232
+    second: mistForest05Particles_141
+  - first:
+      213: -2144607282771261569
+    second: mistForest05Particles_142
+  - first:
+      213: 5046348528201288911
+    second: mistForest05Particles_143
+  - first:
+      213: 9007746934502288601
+    second: mistForest05Particles_144
+  - first:
+      213: -3008857537700479014
+    second: mistForest05Particles_145
+  - first:
+      213: 5349662537724581792
+    second: mistForest05Particles_146
+  - first:
+      213: 9108072788221899804
+    second: mistForest05Particles_147
+  - first:
+      213: 7465728650785803040
+    second: mistForest05Particles_148
+  - first:
+      213: 3224077099773361372
+    second: mistForest05Particles_149
+  - first:
+      213: 6212794307404498771
+    second: mistForest05Particles_150
+  - first:
+      213: -5560749147485281462
+    second: mistForest05Particles_151
+  - first:
+      213: 1073050060727158543
+    second: mistForest05Particles_152
+  - first:
+      213: -4464164706411880298
+    second: mistForest05Particles_153
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 30
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mistForest05Particles_0
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 991
+        width: 16
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d37f18760c71a00800000000000000
+      internalID: 727261415638252904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_1
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 996
+        width: 206
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61623791748470300800000000000000
+      internalID: 218222577157613078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_2
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 1024
+        width: 72
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2437fe3e86ff51020800000000000000
+      internalID: 2312034809690420034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_3
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 1022
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddae7d89de3c35490800000000000000
+      internalID: -7758642307790279971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_4
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 783
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e326e9a75917b90800000000000000
+      internalID: -7245845971586630005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_5
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 802
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82930b5b4ce06a860800000000000000
+      internalID: 7540730864103078184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_6
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 908
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddbeb9bf522d76520800000000000000
+      internalID: 2695353962581453789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_7
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 764
+        width: 241
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2183a31ec1d7d9850800000000000000
+      internalID: 6385397409672476690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_8
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 843
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a052ffd210d40e50800000000000000
+      internalID: 6774768518957256865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_9
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 935
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02d879e401170f50800000000000000
+      internalID: 6847460471234679308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_10
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 864
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c878a7023e77d10800000000000000
+      internalID: 2123415477962640395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_11
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 873
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d715f4dadd2742c90800000000000000
+      internalID: -7195500008210214531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_12
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 788
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c3673d08034211f0800000000000000
+      internalID: -1075723659127594046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_13
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 777
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b1ee7983626a820800000000000000
+      internalID: 2929070632160074645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_14
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 805
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63171aba207a59ff0800000000000000
+      internalID: -29934192596782794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_15
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 755
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a870eb185c5c01480800000000000000
+      internalID: -8930420608999749750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_16
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 772
+        width: 53
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed03b1bb27250660800000000000000
+      internalID: 7351325035370581481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_17
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 960
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12b063661f96f780800000000000000
+      internalID: -8649551115813080550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_18
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 944
+        width: 27
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae65ebe38ccb5da0800000000000000
+      internalID: -5954941215296885084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_19
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 772
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01cc8b3aceb3d300800000000000000
+      internalID: 275773777991483661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_20
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 782
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a713c5472891150800000000000000
+      internalID: 5843845427764492898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_21
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 875
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c22be5c1bf5fa4e70800000000000000
+      internalID: 9100356455917072940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_22
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 781
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423130a6cace03c50800000000000000
+      internalID: 6643069675628598052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_23
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 859
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b243c229c4faa10800000000000000
+      internalID: 1922839756601043825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_24
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 766
+        width: 45
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80646407b8339790800000000000000
+      internalID: -7524608193702109042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_25
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 756
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f037750d9646cf50800000000000000
+      internalID: 6901281119207371000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_26
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 805
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf3b7807d45df450800000000000000
+      internalID: 6124144350830739394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_27
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 816
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c47635e4747b400800000000000000
+      internalID: 339818698622061727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_28
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 805
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a960cd293d1936ad0800000000000000
+      internalID: -2710162212858886502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_29
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 824
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c767a24f1fe1dd8f0800000000000000
+      internalID: -514220757917993348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_30
+      rect:
+        serializedVersion: 2
+        x: 1597
+        y: 696
+        width: 164
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2106058f195f590800000000000000
+      internalID: -7641040697077787956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_31
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 819
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 453e6adf9ca329600800000000000000
+      internalID: 473505550045733716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_32
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 732
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954713850de81ae70800000000000000
+      internalID: 9124731345513313369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_33
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 740
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce38537050d6ea900800000000000000
+      internalID: 697614860652217324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_34
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 732
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2bb86c3dea7dba30800000000000000
+      internalID: 4232674384137468715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_35
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 735
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7c6e7a70cabd1f0800000000000000
+      internalID: -1019031741787617333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_36
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 736
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713520b0644471f40800000000000000
+      internalID: 5699098921083753239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_37
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 700
+        width: 117
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd494d62a1af25130800000000000000
+      internalID: 3554178046176302300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_38
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 736
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03a1283963b35960800000000000000
+      internalID: 7589607061544084238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_39
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 739
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0069275da1f328bd0800000000000000
+      internalID: -2629469847948192256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_40
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 714
+        width: 55
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a472cc779c2404bc0800000000000000
+      internalID: -3800964652434970806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_41
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 616
+        width: 36
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2091daaed3272f300800000000000000
+      internalID: 284415336733546754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_42
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 717
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd26916cf69ac69a0800000000000000
+      internalID: -6238425086284963109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_43
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 725
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf5de9c84553f1b0800000000000000
+      internalID: -5624057738541834289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_44
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 710
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32821d5e50f3512b0800000000000000
+      internalID: -5614512065884379101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_45
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 706
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56bab8e22adb5ecb0800000000000000
+      internalID: -4835250120649102491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_46
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 694
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cbb28058ac9e0bf0800000000000000
+      internalID: -356175073796506683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_47
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 647
+        width: 72
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d27c8e957230eb0800000000000000
+      internalID: -4754913514462171838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_48
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 691
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee887085259019880800000000000000
+      internalID: -8606087163659450130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_49
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 685
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16372dd81a1159680800000000000000
+      internalID: -8749067315530534047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_50
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 673
+        width: 58
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea72f7ccf5e9b390800000000000000
+      internalID: -7801952005593597203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_51
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 682
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974f19bcfe3b43e70800000000000000
+      internalID: 9094091390061769849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_52
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 670
+        width: 46
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15dfa7bf8195fbb90800000000000000
+      internalID: -7223957313445757615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_53
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 662
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f503540115e7ba0800000000000000
+      internalID: -6089340515836207222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_54
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 648
+        width: 54
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd006ec4cadb2dc20800000000000000
+      internalID: 3229852430500233437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_55
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 657
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e53eb43b5fe1a590800000000000000
+      internalID: -7664581915801930265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_56
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 653
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d97cb203c75b93f0800000000000000
+      internalID: -893023606026765866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_57
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 493
+        width: 46
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d4832b2c0eddf7b0800000000000000
+      internalID: -5188747051816221486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_58
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 626
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2d8bed1f93ccaf0800000000000000
+      internalID: -374860957992037678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_59
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 625
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9011645acc50c310800000000000000
+      internalID: 1423239506317873308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_60
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 602
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28649c572d5796b30800000000000000
+      internalID: 4281082467572074114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_61
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 613
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f80c5db048709230800000000000000
+      internalID: 3643544317992896758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_62
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 622
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e953f17f0cd9300800000000000000
+      internalID: 260576521070419608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_63
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 605
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03281f6ef968e2f90800000000000000
+      internalID: -6976490751417810384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_64
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 626
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36d27f15f314a9ad0800000000000000
+      internalID: -2694769686813921949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_65
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 630
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346d0aae16719fe10800000000000000
+      internalID: 2231840799654467139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_66
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 643
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38727aa028c0bdcc0800000000000000
+      internalID: -3685338117408610429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_67
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 581
+        width: 47
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac57a61e47ac5a40800000000000000
+      internalID: 5358341610493402272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_68
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 606
+        width: 24
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb5b4d0162f57270800000000000000
+      internalID: 8247764791247723456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_69
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 598
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a6ab21c2d6c20c0800000000000000
+      internalID: -4599181083391923674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_70
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 584
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a45199106824d2990800000000000000
+      internalID: -7409192668634737334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_71
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 592
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff523d3b4aefe3ab0800000000000000
+      internalID: -5026300150753843713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_72
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 547
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd8288cce0bcb27d0800000000000000
+      internalID: -2942034667135031073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_73
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 590
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f23aa52ddd9a210800000000000000
+      internalID: 1344849859280318259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_74
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 541
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e740cf399d49a660800000000000000
+      internalID: 7397529183527651299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_75
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 570
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54e2ba4c03b4c920800000000000000
+      internalID: 3009727316364551263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_76
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 546
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30e67feff667e710800000000000000
+      internalID: 1722458631912742972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_77
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 571
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c76b79ac42db71060800000000000000
+      internalID: 6924210917820839548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_78
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 550
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9478e54652458d0800000000000000
+      internalID: -2858618750460540423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_79
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 538
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a985d3a8331a3190800000000000000
+      internalID: -7982046255573005915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_80
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 537
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa6106cff36e9f10800000000000000
+      internalID: 2278368411685841579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_81
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 559
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d439f022b8a134b80800000000000000
+      internalID: -8411850494123732147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_82
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 525
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7aa356ba9ec7a3d0800000000000000
+      internalID: -3195358246716855685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_83
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 561
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f544d1c848ad820800000000000000
+      internalID: 2943811043761348491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_84
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 565
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a1759c94130df40800000000000000
+      internalID: 5751150917132425789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_85
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 536
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f531de18c0321ee0800000000000000
+      internalID: -1291916507033291275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_86
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 558
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e85a6d932f0167d0800000000000000
+      internalID: -2927041637174847261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_87
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 540
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8c7c7f372fbc2b0800000000000000
+      internalID: -5563086334793889568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_88
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 542
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e682c230ebdfba60800000000000000
+      internalID: 7692108444542863074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_89
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 532
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b806c7a865c7ff570800000000000000
+      internalID: 8502651332631224459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_90
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 518
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79b9b5a4023ed520800000000000000
+      internalID: 2728673419774769532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_91
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 525
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b206b23f61ad050800000000000000
+      internalID: 5825994301617744795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_92
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 519
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c03823c50d98ad0800000000000000
+      internalID: -2699397407228883958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_93
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 516
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329558b13d6ca4b70800000000000000
+      internalID: 8884131824943847715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_94
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 521
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b5526bd1e84611f0800000000000000
+      internalID: -1074591326195788364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_95
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 503
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b55d339b227c06ce0800000000000000
+      internalID: -1413911331044338341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_96
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 478
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d352dd12b6caeb0800000000000000
+      internalID: -4707269717320712922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_97
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 491
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b029e4032e79e50800000000000000
+      internalID: 6816165258153036643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_98
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 475
+        width: 17
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acedc857d541838d0800000000000000
+      internalID: -2866518771184640310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_99
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 482
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d11b9d17d5fa690800000000000000
+      internalID: -7588744103531045553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_100
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 498
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6313bf0e339986cb0800000000000000
+      internalID: -4870474548904251082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_101
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 502
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce706973d0b8cff0800000000000000
+      internalID: -15568176374841651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_102
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 500
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f01c4ee64be3a30800000000000000
+      internalID: 4196990291133140816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_103
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 499
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b14ff0a6a70a1a930800000000000000
+      internalID: 4152776779038192667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_104
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 503
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee96b9f38a140f70800000000000000
+      internalID: 9152469496856223456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_105
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 507
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b1cb4ae8d14d570800000000000000
+      internalID: 8490443695986580228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_106
+      rect:
+        serializedVersion: 2
+        x: 1590
+        y: 506
+        width: 36
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3800dc2f5e4dede0800000000000000
+      internalID: -1302298546559514564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_107
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 489
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9e282003fef1a40800000000000000
+      internalID: 5341250672564300254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_108
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 487
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ddacdcbe2564ff0800000000000000
+      internalID: -52263172944765599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_109
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 471
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0612f59e9c2da8380800000000000000
+      internalID: -8968123943309336224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_110
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 473
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ba79368ae8d08a0800000000000000
+      internalID: -6337252246763885689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_111
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 455
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b42f70f8ff437530800000000000000
+      internalID: 3851510036937254073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_112
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 444
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61b9fbd882c52e10800000000000000
+      internalID: 2172356288338047342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_113
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 404
+        width: 25
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05d0796cd9ea7eb0800000000000000
+      internalID: -4721204126473464565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_114
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 449
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa6bbd4a79344da0800000000000000
+      internalID: -5961576809278772561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_115
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 375
+        width: 46
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d0871e4b2788c70800000000000000
+      internalID: 8973548378738134372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_116
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 441
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 820033ac85d578130800000000000000
+      internalID: 3568923865645252648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_117
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 418
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c486e5e3630e972f0800000000000000
+      internalID: -974501320769771444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_118
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 429
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1f5896d5a463a80800000000000000
+      internalID: -8487514682670321242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_119
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 261
+        width: 156
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: def0a69c1c87c6830800000000000000
+      internalID: 4065757337311907821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_120
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 424
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b111e822ad17c57a0800000000000000
+      internalID: -6387104989821660901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_121
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 422
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dae51fe4b1d524d0800000000000000
+      internalID: -3159888988495025455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_122
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 405
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97384e1353a6a9b90800000000000000
+      internalID: -7234353074714410119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_123
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 424
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0612e6045eb9eac0800000000000000
+      internalID: -3825317140372515316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_124
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 405
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b9a5fa1a68df570800000000000000
+      internalID: 8502099700535171880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_125
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 405
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 030d3e53995025a50800000000000000
+      internalID: 6508270567096045616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_126
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 383
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb84c43073974e650800000000000000
+      internalID: 6261262659137325244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_127
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 389
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3bb8b6f9303d4e0800000000000000
+      internalID: -1958217429737032754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_128
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 375
+        width: 50
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717bb853cf4882f70800000000000000
+      internalID: 9162719660650247959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_129
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 374
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d0070862f85b5b0800000000000000
+      internalID: -5353215186533610178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_130
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 337
+        width: 55
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 626ca35070b5fcf90800000000000000
+      internalID: -6931221215789267418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_131
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 374
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 712ef001e2079bbb0800000000000000
+      internalID: -4919777774785273321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_132
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 354
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3948b5925c39cd40800000000000000
+      internalID: 5605077536636160315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_133
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 338
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d36efa56b099ab0800000000000000
+      internalID: -5000953379847520927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_134
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 331
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfcbfb1e4e3437140800000000000000
+      internalID: 4716187885106085117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_135
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 189
+        width: 154
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21cd561309b4421e0800000000000000
+      internalID: -2223569233338049518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_136
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 293
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24307f985b9adce60800000000000000
+      internalID: 7984224311566598978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_137
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 285
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bca09d2520664460800000000000000
+      internalID: 7225568364957052084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_138
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 302
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728b453393c9e0900800000000000000
+      internalID: 652630765503559719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_139
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 305
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb93e46573dc68e0800000000000000
+      internalID: -1698750458268247075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_140
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 276
+        width: 75
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335eaf4ad98bb4ea0800000000000000
+      internalID: -5887409100639509197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_141
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 309
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f03e7f8efc7a730800000000000000
+      internalID: 4010402592694931232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_142
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 280
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7704b7f903dc32e0800000000000000
+      internalID: -2144607282771261569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_143
+      rect:
+        serializedVersion: 2
+        x: 1579
+        y: 261
+        width: 57
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fccc04cef3b380640800000000000000
+      internalID: 5046348528201288911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_144
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 243
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc6f91ac12f10d70800000000000000
+      internalID: 9007746934502288601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_145
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 247
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf3b95d2046e36d0800000000000000
+      internalID: -3008857537700479014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_146
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 223
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a7d94dfbb1dd3a40800000000000000
+      internalID: 5349662537724581792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_147
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 217
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c143e5ab1ff566e70800000000000000
+      internalID: 9108072788221899804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_148
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 224
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b4b8b17a89b9760800000000000000
+      internalID: 7465728650785803040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_149
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 221
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc76745a093ebc20800000000000000
+      internalID: 3224077099773361372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_150
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 229
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3570a6b7187483650800000000000000
+      internalID: 6212794307404498771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_151
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 189
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a43651bcc1044d2b0800000000000000
+      internalID: -5560749147485281462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_152
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 160
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f078adf485d34ee00800000000000000
+      internalID: 1073050060727158543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mistForest05Particles_153
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 61
+        width: 151
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 690eb770ad91c02c0800000000000000
+      internalID: -4464164706411880298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mistForest05Particles_0: 727261415638252904
+      mistForest05Particles_1: 218222577157613078
+      mistForest05Particles_10: 2123415477962640395
+      mistForest05Particles_100: -4870474548904251082
+      mistForest05Particles_101: -15568176374841651
+      mistForest05Particles_102: 4196990291133140816
+      mistForest05Particles_103: 4152776779038192667
+      mistForest05Particles_104: 9152469496856223456
+      mistForest05Particles_105: 8490443695986580228
+      mistForest05Particles_106: -1302298546559514564
+      mistForest05Particles_107: 5341250672564300254
+      mistForest05Particles_108: -52263172944765599
+      mistForest05Particles_109: -8968123943309336224
+      mistForest05Particles_11: -7195500008210214531
+      mistForest05Particles_110: -6337252246763885689
+      mistForest05Particles_111: 3851510036937254073
+      mistForest05Particles_112: 2172356288338047342
+      mistForest05Particles_113: -4721204126473464565
+      mistForest05Particles_114: -5961576809278772561
+      mistForest05Particles_115: 8973548378738134372
+      mistForest05Particles_116: 3568923865645252648
+      mistForest05Particles_117: -974501320769771444
+      mistForest05Particles_118: -8487514682670321242
+      mistForest05Particles_119: 4065757337311907821
+      mistForest05Particles_12: -1075723659127594046
+      mistForest05Particles_120: -6387104989821660901
+      mistForest05Particles_121: -3159888988495025455
+      mistForest05Particles_122: -7234353074714410119
+      mistForest05Particles_123: -3825317140372515316
+      mistForest05Particles_124: 8502099700535171880
+      mistForest05Particles_125: 6508270567096045616
+      mistForest05Particles_126: 6261262659137325244
+      mistForest05Particles_127: -1958217429737032754
+      mistForest05Particles_128: 9162719660650247959
+      mistForest05Particles_129: -5353215186533610178
+      mistForest05Particles_13: 2929070632160074645
+      mistForest05Particles_130: -6931221215789267418
+      mistForest05Particles_131: -4919777774785273321
+      mistForest05Particles_132: 5605077536636160315
+      mistForest05Particles_133: -5000953379847520927
+      mistForest05Particles_134: 4716187885106085117
+      mistForest05Particles_135: -2223569233338049518
+      mistForest05Particles_136: 7984224311566598978
+      mistForest05Particles_137: 7225568364957052084
+      mistForest05Particles_138: 652630765503559719
+      mistForest05Particles_139: -1698750458268247075
+      mistForest05Particles_14: -29934192596782794
+      mistForest05Particles_140: -5887409100639509197
+      mistForest05Particles_141: 4010402592694931232
+      mistForest05Particles_142: -2144607282771261569
+      mistForest05Particles_143: 5046348528201288911
+      mistForest05Particles_144: 9007746934502288601
+      mistForest05Particles_145: -3008857537700479014
+      mistForest05Particles_146: 5349662537724581792
+      mistForest05Particles_147: 9108072788221899804
+      mistForest05Particles_148: 7465728650785803040
+      mistForest05Particles_149: 3224077099773361372
+      mistForest05Particles_15: -8930420608999749750
+      mistForest05Particles_150: 6212794307404498771
+      mistForest05Particles_151: -5560749147485281462
+      mistForest05Particles_152: 1073050060727158543
+      mistForest05Particles_153: -4464164706411880298
+      mistForest05Particles_16: 7351325035370581481
+      mistForest05Particles_17: -8649551115813080550
+      mistForest05Particles_18: -5954941215296885084
+      mistForest05Particles_19: 275773777991483661
+      mistForest05Particles_2: 2312034809690420034
+      mistForest05Particles_20: 5843845427764492898
+      mistForest05Particles_21: 9100356455917072940
+      mistForest05Particles_22: 6643069675628598052
+      mistForest05Particles_23: 1922839756601043825
+      mistForest05Particles_24: -7524608193702109042
+      mistForest05Particles_25: 6901281119207371000
+      mistForest05Particles_26: 6124144350830739394
+      mistForest05Particles_27: 339818698622061727
+      mistForest05Particles_28: -2710162212858886502
+      mistForest05Particles_29: -514220757917993348
+      mistForest05Particles_3: -7758642307790279971
+      mistForest05Particles_30: -7641040697077787956
+      mistForest05Particles_31: 473505550045733716
+      mistForest05Particles_32: 9124731345513313369
+      mistForest05Particles_33: 697614860652217324
+      mistForest05Particles_34: 4232674384137468715
+      mistForest05Particles_35: -1019031741787617333
+      mistForest05Particles_36: 5699098921083753239
+      mistForest05Particles_37: 3554178046176302300
+      mistForest05Particles_38: 7589607061544084238
+      mistForest05Particles_39: -2629469847948192256
+      mistForest05Particles_4: -7245845971586630005
+      mistForest05Particles_40: -3800964652434970806
+      mistForest05Particles_41: 284415336733546754
+      mistForest05Particles_42: -6238425086284963109
+      mistForest05Particles_43: -5624057738541834289
+      mistForest05Particles_44: -5614512065884379101
+      mistForest05Particles_45: -4835250120649102491
+      mistForest05Particles_46: -356175073796506683
+      mistForest05Particles_47: -4754913514462171838
+      mistForest05Particles_48: -8606087163659450130
+      mistForest05Particles_49: -8749067315530534047
+      mistForest05Particles_5: 7540730864103078184
+      mistForest05Particles_50: -7801952005593597203
+      mistForest05Particles_51: 9094091390061769849
+      mistForest05Particles_52: -7223957313445757615
+      mistForest05Particles_53: -6089340515836207222
+      mistForest05Particles_54: 3229852430500233437
+      mistForest05Particles_55: -7664581915801930265
+      mistForest05Particles_56: -893023606026765866
+      mistForest05Particles_57: -5188747051816221486
+      mistForest05Particles_58: -374860957992037678
+      mistForest05Particles_59: 1423239506317873308
+      mistForest05Particles_6: 2695353962581453789
+      mistForest05Particles_60: 4281082467572074114
+      mistForest05Particles_61: 3643544317992896758
+      mistForest05Particles_62: 260576521070419608
+      mistForest05Particles_63: -6976490751417810384
+      mistForest05Particles_64: -2694769686813921949
+      mistForest05Particles_65: 2231840799654467139
+      mistForest05Particles_66: -3685338117408610429
+      mistForest05Particles_67: 5358341610493402272
+      mistForest05Particles_68: 8247764791247723456
+      mistForest05Particles_69: -4599181083391923674
+      mistForest05Particles_7: 6385397409672476690
+      mistForest05Particles_70: -7409192668634737334
+      mistForest05Particles_71: -5026300150753843713
+      mistForest05Particles_72: -2942034667135031073
+      mistForest05Particles_73: 1344849859280318259
+      mistForest05Particles_74: 7397529183527651299
+      mistForest05Particles_75: 3009727316364551263
+      mistForest05Particles_76: 1722458631912742972
+      mistForest05Particles_77: 6924210917820839548
+      mistForest05Particles_78: -2858618750460540423
+      mistForest05Particles_79: -7982046255573005915
+      mistForest05Particles_8: 6774768518957256865
+      mistForest05Particles_80: 2278368411685841579
+      mistForest05Particles_81: -8411850494123732147
+      mistForest05Particles_82: -3195358246716855685
+      mistForest05Particles_83: 2943811043761348491
+      mistForest05Particles_84: 5751150917132425789
+      mistForest05Particles_85: -1291916507033291275
+      mistForest05Particles_86: -2927041637174847261
+      mistForest05Particles_87: -5563086334793889568
+      mistForest05Particles_88: 7692108444542863074
+      mistForest05Particles_89: 8502651332631224459
+      mistForest05Particles_9: 6847460471234679308
+      mistForest05Particles_90: 2728673419774769532
+      mistForest05Particles_91: 5825994301617744795
+      mistForest05Particles_92: -2699397407228883958
+      mistForest05Particles_93: 8884131824943847715
+      mistForest05Particles_94: -1074591326195788364
+      mistForest05Particles_95: -1413911331044338341
+      mistForest05Particles_96: -4707269717320712922
+      mistForest05Particles_97: 6816165258153036643
+      mistForest05Particles_98: -2866518771184640310
+      mistForest05Particles_99: -7588744103531045553
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
